@@ -16,7 +16,5 @@ public class Ex3_AnyAttribute
         driver.findElement(By.cssSelector("input[placeholder='Enter Name']")).sendKeys("abc");
 //        driver.findElement(By.cssSelector("*[placeholder='Enter Name']")).sendKeys("abc");
 //        driver.findElement(By.cssSelector("[placeholder='Enter Name']")).sendKeys("abc");
-
-
     }
 }
